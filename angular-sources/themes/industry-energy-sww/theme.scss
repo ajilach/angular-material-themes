@@ -174,17 +174,13 @@ $theme: mat.define-theme((
   @include mat.all-component-themes($theme);
   @include mat.typography-hierarchy($theme);
 
-  // Collaborator View: Akzentflächen grau statt orange (Kopfband, Login-Hintergrund, Avatar)
+  // Collaborator View: Kopfband und Login-Hintergrund zarter als primary-container
   @include mat.fab-overrides((
-    container-color: map.get($_palettes, neutral, 94),
-    foreground-color: map.get($_palettes, primary, 40),
+    container-color: map.get($_palettes, primary, 95),
   ));
 
-  // Collaborator View: Fusszeile dunkelgrau wie die SWW-Website, «Unterlagen zurücksenden» darauf weiss
-  @include mat.datepicker-overrides((
-    calendar-date-in-overlap-range-selected-state-background-color: map.get($_palettes, secondary, 30),
-  ));
-  @include mat.snack-bar-overrides((
-    button-color: map.get($_palettes, primary, 100),
+  // Karten im hellen Grau der SWW-Website (#F9F9F9)
+  @include mat.card-overrides((
+    elevated-container-color: map.get($_palettes, neutral, 98),
   ));
 }
