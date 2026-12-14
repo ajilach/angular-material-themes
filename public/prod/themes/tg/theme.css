@@ -1045,7 +1045,11 @@
   display: none;
 }
 
-app-case-completion #personalMessageContainer {
+#personalMessageContainer {
+  display: none;
+}
+
+#deadlineContainer {
   display: none;
 }
 
