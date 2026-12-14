@@ -341,8 +341,12 @@ $dark-theme: mat.define-theme((
         display: none;
 }
 
-// Hide the personal message only in "Fall abschliessen"; "Informationen anfordern" keeps it (same element id in both masks)
-app-case-completion #personalMessageContainer {
+// PROD only (branch theme/tg-prod, not on master): hide the personal message in "Fall abschliessen" and in "Informationen anfordern" (same element id in both masks)
+#personalMessageContainer {
+        display: none;
+}
+// PROD only: hide the optional deadline in "Informationen anfordern"; only safe while requestInformation.deadlineRequired is false for tg
+#deadlineContainer {
         display: none;
 }
 
