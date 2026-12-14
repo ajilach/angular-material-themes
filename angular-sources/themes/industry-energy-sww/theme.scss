@@ -183,4 +183,9 @@ $theme: mat.define-theme((
   @include mat.card-overrides((
     elevated-container-color: map.get($_palettes, neutral, 98),
   ));
+
+  // Ampelfarben der Beurteilungen: feste Statusfarben, nicht aus der Primärfarbe abgeleitet
+  --FHCP-ASSESSMENT-GREEN: #2c8877;
+  --FHCP-ASSESSMENT-ORANGE: #d67942;
+  --FHCP-ASSESSMENT-RED: #c24463;
 }
