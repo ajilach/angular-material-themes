@@ -334,6 +334,11 @@ $dark-theme: mat.define-theme((
         --FHCP-TAG-REVIEW-COLOR: #8944E0;
         --FHCP-TAG-COMPLETED-TEXT-COLOR: white;
         --FHCP-TAG-COMPLETED-COLOR: #12531B;
+
+        // Ampelfarben der Beurteilungen: feste Statusfarben, nicht aus der Primärfarbe abgeleitet
+        --FHCP-ASSESSMENT-GREEN: #2c8877;
+        --FHCP-ASSESSMENT-ORANGE: #d67942;
+        --FHCP-ASSESSMENT-RED: #c24463;
 }
 
 // Custom TG adjustments (T.Bruecker)

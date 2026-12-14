@@ -174,4 +174,9 @@ $light-theme: mat.define-theme((
 :root {
   @include mat.all-component-themes($light-theme);
   @include mat.typography-hierarchy($light-theme);
+
+  // Ampelfarben der Beurteilungen: feste Statusfarben, nicht aus der Primärfarbe abgeleitet
+  --FHCP-ASSESSMENT-GREEN: #2c8877;
+  --FHCP-ASSESSMENT-ORANGE: #d67942;
+  --FHCP-ASSESSMENT-RED: #c24463;
 }
